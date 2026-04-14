@@ -16,7 +16,7 @@ const ErrorPage = () => {
         </h1>
         
         <p className="mt-6 text-base leading-7 text-gray-600">
-          Sorry, we couldn’t find the page you’re looking for. 
+          Sorry, we couldn't find the page you're looking for. 
           It might have been moved or deleted.
         </p>
 
@@ -24,7 +24,7 @@ const ErrorPage = () => {
         <div className="mt-10 flex items-center justify-center gap-x-6">
           <button
             onClick={() => navigate('/')}
-            className="rounded-md bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-all"
+            className="rounded-md bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 transition-all"
           >
             Go back home
           </button>

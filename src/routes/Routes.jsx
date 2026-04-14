@@ -18,6 +18,10 @@ export const router = createBrowserRouter([
     {
       path: "/books",
       element: <Bookpage/>
+    },
+    {
+        path: "/bookDetails/:id",
+        element: <Bookpage></Bookpage>
     }
   ],
 
